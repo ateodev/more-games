@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://addons/more_games/more_games_button.gd" id="1"]
+[ext_resource type="Texture2D" path="res://addons/more_games/buttons/more-games-dark-128.png" id="2"]
+
+[node name="MoreGamesButton" type="TextureButton"]
+offset_right = 96.0
+offset_bottom = 96.0
+texture_normal = ExtResource("2")
+ignore_texture_size = true
+stretch_mode = 5
+script = ExtResource("1")

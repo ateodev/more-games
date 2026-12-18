@@ -1,0 +1,22 @@
+{
+    "name": "Ateo.MoreGames",
+    "rootNamespace": "Ateo.MoreGames",
+    "references": [
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.ugui",
+            "expression": "1.0.0",
+            "define": "MORE_GAMES_UGUI"
+        }
+    ],
+    "noEngineReferences": false
+}

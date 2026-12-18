@@ -1,0 +1,13 @@
+{
+  "name": "more-games",
+  "private": true,
+  "description": "More games button for Unity and Godot",
+  "type": "module",
+  "scripts": {
+    "buttons": "node buttons/build-buttons.mjs",
+    "test": "bash test/install.test.sh"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.5"
+  }
+}
